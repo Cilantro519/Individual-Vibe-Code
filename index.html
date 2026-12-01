@@ -1,1 +1,120 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NPR Transcript Structured Extractor | Computational Journalism</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="npr-tag npr-red">N</span>
+        <span class="npr-tag npr-black">P</span>
+        <span class="npr-tag npr-blue">R</span>
+        <span class="subtitle">AI Podcast Transcript Explorer & Source Database</span>
+      </div>
+      <h1 id="program-title">Loading Episode...</h1>
+      <p id="episode-meta" class="meta-line"></p>
+      <p id="source-note" class="note-line"></p>
+    </div>
+  </header>
 
+  <main class="container">
+    <!-- Summary Metrics -->
+    <section class="stats-grid" aria-label="Extraction Overview">
+      <div class="stat-card">
+        <span class="stat-number" id="stat-segments">0</span>
+        <span class="stat-label">Topic Segments</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="stat-sources">0</span>
+        <span class="stat-label">Extracted Entities</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="stat-quotes">0</span>
+        <span class="stat-label">Notable Quotes</span>
+      </div>
+    </section>
+
+    <!-- 1. Topic Segment Navigator -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>1. Listener Topic Navigator (Unstructured → Structured)</h2>
+        <button id="reset-segment-btn" class="btn-secondary" type="button">Show All Segments</button>
+      </div>
+      <p class="section-desc">
+        Select a broadcast segment below to filter quotes and sources, and inspect the raw unstructured transcript excerpt alongside its structured summary.
+      </p>
+      <div id="segments-container" class="segments-grid"></div>
+
+      <div id="raw-compare-box" class="compare-box hidden">
+        <h3>Before & After: Raw Transcript Excerpt</h3>
+        <p class="cue-label" id="compare-cue"></p>
+        <pre id="compare-raw-text" class="raw-text"></pre>
+      </div>
+    </section>
+
+    <!-- 2. Newsroom Source & Entity Database -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>2. Newsroom Source & Entity Database</h2>
+      </div>
+      <p class="section-desc">
+        Tracks every quoted interviewee, public figure, organization, and location mentioned in the episode to help editors audit recurring voices.
+      </p>
+
+      <div class="controls-row">
+        <div class="filter-pills" id="category-filters">
+          <button class="pill active" data-category="ALL" type="button">All Entities</button>
+          <button class="pill" data-category="Quoted Interviewee" type="button">Quoted Interviewees</button>
+          <button class="pill" data-category="Public Figure" type="button">Public Figures</button>
+          <button class="pill" data-category="Organization" type="button">Organizations</button>
+          <button class="pill" data-category="Place" type="button">Places</button>
+        </div>
+        <input
+          type="search"
+          id="entity-search"
+          class="search-input"
+          placeholder="Search people, roles, or places..."
+          aria-label="Search entities"
+        />
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Role / Affiliation</th>
+              <th>Segment</th>
+              <th>Broadcast Context</th>
+            </tr>
+          </thead>
+          <tbody id="entities-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Verbatim Quotes Explorer -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>3. Verbatim Quote Index</h2>
+      </div>
+      <p class="section-desc">
+        Isolated soundbites tagged by speaker and story segment for quick verification or longitudinal quote tracking.
+      </p>
+      <div id="quotes-container" class="quotes-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with HTML, CSS, and Vanilla JavaScript for Computational Journalism. Data stored statically in <code>data/up-first-nov-20.json</code>.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
