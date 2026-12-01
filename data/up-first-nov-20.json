@@ -1,0 +1,202 @@
+{
+  "episode_metadata": {
+    "program": "Up First (NPR News)",
+    "date": "November 20, 2026",
+    "hosts": ["Steve Inskeep", "Leila Fadel"],
+    "source_note": "Extracted from raw NPR broadcast transcript using LLM structured output schema."
+  },
+  "topic_segments": [
+    {
+      "segment_order": 1,
+      "title": "Cold Open & Headlines Overview",
+      "opening_cue": "LEILA FADEL, HOST: Democrats want to use the next government funding bill...",
+      "correspondent": "Steve Inskeep & Leila Fadel (Hosts)",
+      "summary": "Teases the three top stories: Senate Democrats' leverage over Iran war funding, U.S. chip exports to Chinese companies, and a delayed Army detonation in Iowa.",
+      "raw_excerpt": "LEILA FADEL, HOST: Democrats want to use the next government funding bill to force an end to the war in Iran. STEVE INSKEEP, HOST: That could trigger another government shutdown fight with Republicans next month. Can Democrats stay united on how far they want to push?"
+    },
+    {
+      "segment_order": 2,
+      "title": "Iran War Funding & Government Shutdown Leverage",
+      "opening_cue": "INSKEEP: Democrats who won this month's elections have yet to take charge of Congress...",
+      "correspondent": "Claudia Grisales (NPR Congressional Correspondent)",
+      "summary": "Explores Senate Democrats' debate over using the December 11 spending deadline to cut off funding for the unauthorized eight-month war in Iran, Republican pushback via potential budget reconciliation, and internal Senate Democratic leadership tensions.",
+      "raw_excerpt": "GRISALES: Well, Congress needs to pass a government funding measure to avoid a government shutdown ahead of a December 11 deadline... TIM KAINE: If you want to keep waging war against Iran, there is a path to do it. Come and seek a congressional authorization, which they should have done from the first day... THOM TILLIS: That's a legitimate funding request. And if the Democrats won't play ball with us, then clearly, we have to use every device we can to do it."
+    },
+    {
+      "segment_order": 3,
+      "title": "U.S. Advanced Chip Sales to China & National Security Debate",
+      "opening_cue": "INSKEEP: President Trump had warm words and a warm embrace for President Xi Jinping...",
+      "correspondent": "Greg Myre (NPR National Security Correspondent)",
+      "summary": "Examines the approval of nearly 900,000 advanced Nvidia and AMD chips for Chinese firms—including Pentagon-flagged companies like Alibaba and Tencent—contrasting tech lobbying arguments against national security warnings.",
+      "raw_excerpt": "MYRE: And as of May this year, the Trump administration had approved the sale of nearly 900,000 advanced chips to Chinese companies. Some are very well known, like Alibaba and Tencent... ALPEROVITCH: Selling chips to China is akin to selling rockets to the Soviet Union to win the moon race. It makes zero sense. The Chinese military, the Chinese intelligence services will use them against our interests."
+    },
+    {
+      "segment_order": 4,
+      "title": "Delayed Army Lead Azide Detonation in Iowa",
+      "opening_cue": "INSKEEP: We have an explosive story this morning, or rather a story about explosives.",
+      "correspondent": "Eliza Billingham (Iowa Public Radio)",
+      "summary": "Details the U.S. Army's decision to delay blowing up 9,500 pounds of unstable lead azide in Middletown, Iowa until Monday following lawsuits and public outcry, balanced against cold-weather volatility risks and lead-dust plume monitoring.",
+      "raw_excerpt": "BILLINGHAM: Well, the Iowa Army Ammunition Plant in Middletown, Iowa, produces medium- and large-caliber ammunition... JUSTINE BARATI: The primary concern that we have right now is that lead azide can become more volatile when it is exposed to lower temperatures."
+    }
+  ],
+  "sources_and_entities": [
+    {
+      "name": "Tim Kaine",
+      "category": "Quoted Interviewee",
+      "role": "U.S. Senator (D-Virginia)",
+      "segment": 2,
+      "context": "Argues the war with Iran is unauthorized and Democrats should block war funding in the stopgap bill."
+    },
+    {
+      "name": "Thom Tillis",
+      "category": "Quoted Interviewee",
+      "role": "U.S. Senator (R-North Carolina)",
+      "segment": 2,
+      "context": "Warns pulling funding endangers troops and says Republicans will use every procedural device to replenish stockpiles."
+    },
+    {
+      "name": "Dmitri Alperovitch",
+      "category": "Quoted Interviewee",
+      "role": "CrowdStrike founder; author of 'World On The Brink'",
+      "segment": 3,
+      "context": "Critiques selling advanced chips to China as a severe national security blunder."
+    },
+    {
+      "name": "Justine Barati",
+      "category": "Quoted Interviewee",
+      "role": "U.S. Army spokesperson",
+      "segment": 4,
+      "context": "Explains that dropping temperatures increase the volatility of crystallized lead azide."
+    },
+    {
+      "name": "Donald Trump",
+      "category": "Public Figure",
+      "role": "President of the United States",
+      "segment": 2,
+      "context": "Ordered attacks without congressional declaration of war; met Xi Jinping and approved chip sales."
+    },
+    {
+      "name": "Chris Van Hollen",
+      "category": "Public Figure",
+      "role": "U.S. Senator (D-Maryland)",
+      "segment": 2,
+      "context": "Backs cutting war funding now as part of Senate leadership bid."
+    },
+    {
+      "name": "Chuck Schumer",
+      "category": "Public Figure",
+      "role": "U.S. Senator (D-New York), Senate Democratic Leader",
+      "segment": 2,
+      "context": "Has not committed to a strategy ahead of the spending bill deadline."
+    },
+    {
+      "name": "Xi Jinping",
+      "category": "Public Figure",
+      "role": "President of China",
+      "segment": 3,
+      "context": "Met with President Trump at summit in China."
+    },
+    {
+      "name": "Jensen Huang",
+      "category": "Public Figure",
+      "role": "Former Nvidia leader",
+      "segment": 3,
+      "context": "Lobbied the U.S. government to allow chip sales to China."
+    },
+    {
+      "name": "Brian Mast",
+      "category": "Public Figure",
+      "role": "U.S. Representative (R-Florida), Chair of House Foreign Affairs Committee",
+      "segment": 3,
+      "context": "Released list of Nvidia and AMD chip export requests."
+    },
+    {
+      "name": "Adam Telle",
+      "category": "Public Figure",
+      "role": "Acting Secretary of the Army",
+      "segment": 4,
+      "context": "Announced delay of the Iowa detonation until Monday."
+    },
+    {
+      "name": "Nvidia & AMD",
+      "category": "Organization",
+      "role": "Semiconductor manufacturers",
+      "segment": 3,
+      "context": "Requested approval to sell nearly 900,000 advanced chips to Chinese firms."
+    },
+    {
+      "name": "Alibaba & Tencent",
+      "category": "Organization",
+      "role": "Chinese technology companies",
+      "segment": 3,
+      "context": "Flagged on a Pentagon list of Chinese firms linked to China's military."
+    },
+    {
+      "name": "Iowa Environmental Council & Sierra Club",
+      "category": "Organization",
+      "role": "Environmental advocacy organizations",
+      "segment": 4,
+      "context": "Sued the EPA over the planned lead azide detonation."
+    },
+    {
+      "name": "U.S. Environmental Protection Agency (EPA)",
+      "category": "Organization",
+      "role": "Federal agency",
+      "segment": 4,
+      "context": "Sued over detonation approval; monitoring air quality alongside the Army and University of Iowa."
+    },
+    {
+      "name": "Middletown, Iowa",
+      "category": "Place",
+      "role": "Site of Iowa Army Ammunition Plant",
+      "segment": 4,
+      "context": "Location of 9,500 pounds of deteriorating lead azide."
+    },
+    {
+      "name": "Iran",
+      "category": "Place",
+      "role": "Country",
+      "segment": 2,
+      "context": "Subject of ongoing U.S. military conflict and Senate funding debate."
+    },
+    {
+      "name": "China",
+      "category": "Place",
+      "role": "Country",
+      "segment": 3,
+      "context": "Destination of approved U.S. semiconductor exports."
+    }
+  ],
+  "notable_quotes": [
+    {
+      "speaker": "Tim Kaine",
+      "role": "U.S. Senator (D-Virginia)",
+      "segment": 2,
+      "quote": "If you want to keep waging war against Iran, there is a path to do it. Come and seek a congressional authorization, which they should have done from the first day."
+    },
+    {
+      "speaker": "Thom Tillis",
+      "role": "U.S. Senator (R-North Carolina)",
+      "segment": 2,
+      "quote": "That's a legitimate funding request. And if the Democrats won't play ball with us, then clearly, we have to use every device we can to do it."
+    },
+    {
+      "speaker": "Dmitri Alperovitch",
+      "role": "CrowdStrike founder",
+      "segment": 3,
+      "quote": "Selling chips to China is akin to selling rockets to the Soviet Union to win the moon race. It makes zero sense. The Chinese military, the Chinese intelligence services will use them against our interests."
+    },
+    {
+      "speaker": "Dmitri Alperovitch",
+      "role": "CrowdStrike founder",
+      "segment": 3,
+      "quote": "These are all China hawks. And yet out of nowhere you had these tech guys, led by Jensen Huang, swoop in and basically hijack that entire policy and sideline the entire national security cabinet of this administration."
+    },
+    {
+      "speaker": "Justine Barati",
+      "role": "U.S. Army spokesperson",
+      "segment": 4,
+      "quote": "The primary concern that we have right now is that lead azide can become more volatile when it is exposed to lower temperatures."
+    }
+  ]
+}
